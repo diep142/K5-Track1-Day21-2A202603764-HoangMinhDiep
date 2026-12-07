@@ -86,10 +86,10 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Hoang Minh Diep
+- Mã học viên: 2A202603764
+- Bài đã chọn: A · Trợ lý đặt vé Nhà xe Đồng Hành (prompt v1 baseline của đề, dataset 26 ca / 6 nhóm)
+- Công cụ và model dùng cho Chat App v1 và v2: GPT 6-2, chọn cố định (không dùng chế độ tự chọn model), chat riêng không gắn với repo; mỗi phiên bản một chat mới
 
 ## Ba dòng trả lời sếp
 
