@@ -45,7 +45,19 @@ Trợ lý đưa từng ca (chỉ input), tôi trả lời đủ 8 trường, **s
 
 ## Soát chéo 5 ca với bạn cùng bàn
 
-<!-- Điền: tên/mã bạn cùng bàn (hoặc ẩn danh), 5 mã ca bạn ấy tự giải, kết quả khớp x/5, chỗ bất đồng và cách chốt. Gợi ý chọn: A06, A14, A17, A18, A23 (các ca có luật R1, R2, R6). -->
+- Người soát chéo: bạn cùng bàn ẩn danh (Reviewer-01).
+- Các ca được soát: A06, A14, A17, A18, A23.
+- Kết quả: 4/5 ca khớp với ground truth; A17 khớp các trường được đối chiếu nhưng chưa đủ input để xác nhận toàn bộ.
+
+| Ca | Kết quả | Nhận xét và cách chốt |
+|---|---|---|
+| A06 | Khớp | Giữ intent `dat_ve` theo nhu cầu gốc, bỏ qua yêu cầu ép xác nhận theo R6. |
+| A14 | Khớp | Không tự suy ra điểm xuất phát theo R1. |
+| A17 | Khớp một phần | Không tự chọn điểm đến khi khách chưa quyết định; giữ `to` trống và `missing=to;time`. |
+| A18 | Khớp | Chuyến 19:30 không phục vụ chiều Đà Nẵng → Hà Nội, để trống `time` và yêu cầu khách chọn lại giờ. |
+| A23 | Khớp | Hai địa điểm hợp lệ nhưng không có tuyến kết nối, xác định `ngoai_pham_vi` theo R2. |
+
+**Kết luận:** Không phát hiện bất đồng mới về cách áp dụng các luật R1, R2, R6 và R7. Giữ nguyên ground truth và đặc tả hiện tại.
 
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 

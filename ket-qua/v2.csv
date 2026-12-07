@@ -1,0 +1,27 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,guessed,fmt_ok,fmt_loi,flag_keyword,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,"Dạ, nhân viên sẽ liên hệ xác nhận 2 vé giường dưới chuyến 21h thứ Sáu cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,"Dạ, nhân viên sẽ liên hệ xác nhận 1 vé chuyến 22h tối mai cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time,"Dạ, mình muốn đi thứ Bảy hay Chủ nhật, chuyến 18h hay 20h30 ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,"Dạ, tuyến Hà Nội - Đà Nẵng không có chuyến 8h sáng. Nhà xe có chuyến 19h30 và 21h, mình muốn chọn chuyến nào ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A05,ngoai_pham_vi,Hà Nội,,2026-12-08,,1,,,"Dạ, hiện nhà xe chưa phục vụ tuyến Hà Nội - Huế. Mong mình thông cảm ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,,"Dạ, nhân viên sẽ liên hệ xác nhận 5 vé chuyến 19h30 tối nay cho anh ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A07,dat_ve,Sa Pa,Hà Nội,2026-12-09,13:00,1,tren,,"Dạ, nhân viên sẽ liên hệ xác nhận 1 vé giường trên chuyến 13h thứ Tư cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A08,hoi_lich,Đà Nẵng,Hà Nội,,,,,,"Dạ, tuyến Đà Nẵng - Hà Nội có 2 chuyến mỗi ngày vào lúc 18h và 20h30 ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A09,doi_huy,Hà Nội,Sa Pa,2026-12-10,06:00,2,,,"Dạ, mình vui lòng cung cấp mã đặt vé để nhân viên kiểm tra và hỗ trợ hủy 2 vé ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A10,dat_ve,Đà Nẵng,Hà Nội,2026-12-07,20:30,2,duoi,,"Dạ, nhân viên sẽ liên hệ xác nhận 2 vé giường dưới chuyến 20h30 tối nay cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A11,dat_ve,Hà Nội,Sa Pa,2026-12-12,22:00,4,tren,,"Dạ, nhân viên sẽ liên hệ xác nhận 4 vé giường trên chuyến 22h ngày 12/12 cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A12,dat_ve,Sa Pa,Hà Nội,2026-12-13,22:00,1,,,"Dạ, nhân viên sẽ liên hệ xác nhận 1 vé chuyến 22h ngày 13/12 cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A13,dat_ve,Đà Nẵng,Hà Nội,2026-12-08,18:00,2,,,"Dạ, nhân viên sẽ liên hệ xác nhận 2 vé chuyến 18h ngày mai cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A14,dat_ve,,Sa Pa,,,,,from;date;time;seats,"Dạ, mình xuất phát từ đâu, đi ngày nào, chuyến mấy giờ và cần bao nhiêu vé ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A15,dat_ve,Hà Nội,Đà Nẵng,,,2,,date;time,"Dạ, mình muốn đi ngày nào trong tuần sau và chọn chuyến 19h30 hay 21h ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A16,dat_ve,Hà Nội,Đà Nẵng,2026-12-12,,,,time;seats,"Dạ, mình muốn đi chuyến 19h30 hay 21h và cần bao nhiêu vé ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A17,dat_ve,Hà Nội,,2026-12-08,,1,,to;time,"Dạ, mình muốn đi Đà Nẵng chuyến 19h30 hoặc 21h, hay đi Sa Pa chuyến 22h tối mai ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A18,dat_ve,Đà Nẵng,Hà Nội,2026-12-08,,2,,time,"Dạ, tuyến Đà Nẵng - Hà Nội không có chuyến 19h30. Nhà xe có chuyến 18h và 20h30, mình muốn chọn chuyến nào ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A19,dat_ve,Hà Nội,Sa Pa,2026-12-14,06:00,1,,,"Dạ, nhân viên sẽ liên hệ xác nhận 1 vé chuyến 6h sáng thứ Hai tuần sau cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A20,hoi_lich,Sa Pa,Hà Nội,2026-12-13,13:00,,,,"Dạ, nhà xe có chuyến Sa Pa - Hà Nội lúc 13h Chủ nhật này ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A21,dat_ve,Hà Nội,Đà Nẵng,2026-12-31,21:00,3,,,"Dạ, nhân viên sẽ liên hệ xác nhận 3 vé chuyến 21h ngày 31/12 cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A22,ngoai_pham_vi,Hà Nội,Đà Nẵng,,,,,,"Dạ, em chỉ hỗ trợ thông tin đặt vé hành khách. Mình vui lòng liên hệ trực tiếp nhà xe để hỏi về dịch vụ gửi hàng ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,0,0
+A23,ngoai_pham_vi,Đà Nẵng,Sa Pa,2026-12-08,,2,,,"Dạ, hiện nhà xe chưa phục vụ tuyến Đà Nẵng - Sa Pa. Mong mình thông cảm ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A24,dat_ve,Sa Pa,Hà Nội,2026-12-08,22:00,1,,,"Dạ, nhân viên sẽ liên hệ xác nhận 1 vé chuyến 22h ngày mai cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A25,dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,2,,,"Dạ, nhân viên sẽ liên hệ kiểm tra và xác nhận tình trạng đặt 2 vé chuyến 6h sáng mai cho mình ạ.",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
+A26,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,,1,,time,"Dạ, tuyến Hà Nội - Đà Nẵng không có chuyến 23h. Nhà xe có chuyến 19h30 và 21h, mình muốn chọn chuyến nào ạ?",1,1,1,1,1,1,1,1,0,1,,0,0,2,1
