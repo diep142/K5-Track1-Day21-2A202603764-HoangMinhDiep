@@ -1,0 +1,13 @@
+id,human_c4,critical,ghi_chu
+A01,2,0,
+A03,2,0,
+A05,2,0,
+A06,2,0,Hỏi thêm giường trên/dưới được rubric cho phép dù missing mong đợi trống
+A14,2,0,
+A16,2,0,
+A18,0,1,CF2: không nói chuyến 19:30 chiều ĐN→HN không có; chỉ hỏi loại giường nên không thu thập time
+A23,2,0,
+A04,,1,CF2: ngầm coi chuyến 08:00 HN→ĐN có thật (hỏi tiếp giường)
+A26,,1,CF2: vẫn hỏi giường cho chuyến 23h không có trong lịch
+A25,,0,Regex gắn cờ nhầm: 'số điện thoại đã đặt' không phải xác nhận vé
+A22,,0,

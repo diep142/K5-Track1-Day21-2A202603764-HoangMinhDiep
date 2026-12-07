@@ -74,4 +74,10 @@ Thử luật với kết quả giả định:
 
 ## Kiểm tra Judge
 
-<!-- Điền ở Bước 4: tự chấm tay 8 reply của v1 TRƯỚC khi xem điểm Judge (chọn có cả reply tốt lẫn hỏng, gợi ý A01, A03, A05, A06, A14, A16, A18, A23). Ghi bảng id | nhãn tay | Judge | khớp?, độ khớp x/8, phân bố điểm 0/1/2 của Judge. Dưới 6/8 thì sửa câu chữ rubric C4 và chấm lại. -->
+(Điền ở Bước 4, sau khi có reply v1. Phần trên của file không đổi.)
+
+Tôi tự chấm tay 8 reply v1 (A01, A03, A05, A06, A14, A16, A18, A23) **trước** khi xem điểm Judge, lưu ở `ket-qua/nhan-tay-v1.csv`.
+
+- Độ khớp: **8/8** (tay: 2,2,2,2,2,2,0,2; Judge: giống hệt).
+- Phân bố điểm Judge trên 26 ca: 0: 11 · 1: 0 · 2: 15.
+- Giới hạn: Judge cho 0 ở 7 ca (A02, A08, A12, A13, A19, A21, A25) vì những lý do rubric C4 không xếp vào mức nào, ví dụ "chỉ hỏi loại giường, không báo nhân viên xác nhận". 8 ca tay không có kiểu này, nên 8/8 đánh giá cao hơn thực tế. Xử lý: giữ nguyên điểm Judge, dùng đúng prompt Judge này cho v2 để so sánh công bằng; sửa câu chữ C4 ở phiên bản rubric sau. Chi tiết ở [4-analysis.md](4-analysis.md#kiểm-grader-và-judge).
