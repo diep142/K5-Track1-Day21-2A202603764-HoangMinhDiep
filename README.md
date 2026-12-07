@@ -93,6 +93,6 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 4/26 ca đạt (15 %), 3 lỗi nghiêm trọng (trả lời như thể có chuyến 8h, 19h30 sai chiều, 23h không tồn tại); trượt mọi ngưỡng, chủ yếu vì trường `missing` sai 22/26 ca và prompt không có giờ chạy.
+- Kết quả v2: 25/26 ca đạt (96 %), 0 lỗi nghiêm trọng, mọi trường đúng 100 %, 0 ca thụt lùi; còn 1 ca (A22 gửi hàng) reply chưa nói rõ là không có dịch vụ.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** prompt v2, vì qua mọi ngưỡng đã commit trước khi chạy (≥ 80 % ca đạt, 0 critical, mỗi trường và mỗi nhóm nặng ≥ ngưỡng) và không có ca thụt lùi ở nhóm nặng; kèm điều kiện chạy 3 ca dataset v1.1 (A27–A29) trước khi dùng thật vì mỗi bản mới chạy 1 lần.
